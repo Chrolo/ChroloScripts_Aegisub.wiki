@@ -5,10 +5,10 @@ chrolo/lib.lua is where a lot of useful functions come from. Here I will attempt
 note: the whole includes/chrolo/ folder will have to be refactored at some point as it's far too monolithic. I will update this wiki when that happens.
  
 ***
-Functions available:
+## Functions available:
 | Function name | short description |
 |---|---|
-| (getTextBound)[#getTextBound] | returns the width and height of the given line, as well as sub-component sizes |
+| [getTextBound](#getTextBound) | returns the width and height of the given line, as well as sub-component sizes |
 
 ***
 ##getTextBound
