@@ -8,8 +8,8 @@ note: the whole includes/chrolo/ folder will have to be refactored at some point
 ## Functions available:
 | Function name | short description |
 |---|---|
-| [getTextBound](#getTextBound) | returns the width and height of the given line, as well as sub-component sizes |
-| [getTextBoundCoords](#getTextBoundCoords) | returns the coordinates for the 4 corners of the line |
+| [getTextBound](#gettextbound) | returns the width and height of the given line, as well as sub-component sizes |
+| [getTextBoundCoords](#gettextboundcoords) | returns the coordinates for the 4 corners of the line |
 
 
 ***
