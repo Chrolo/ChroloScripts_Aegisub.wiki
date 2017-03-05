@@ -11,7 +11,9 @@ note: the whole includes/chrolo/ folder will have to be refactored at some point
 | [getTextBound](#getTextBound) | returns the width and height of the given line, as well as sub-component sizes |
 | [getTextBoundCoords](#getTextBoundCoords) | returns the coordinates for the 4 corners of the line |
 
+
 ***
+
 ##getTextBound
 ### params
 * __subs__ : `<ASS_File_Data>` : The data for the subtitle file. This is needed to exactly style information from.
@@ -27,7 +29,9 @@ This function returns 3 parameters:
   * `height`: height of that line
   * `width`: width of that line
   * for each line, it is also split up by the tags present, with sizes of each tag section being calculated.
+
 ***
+
 ##getTextBoundCoords
 
 This function is mainly useful for messing around with your \an without changing the text's position.
